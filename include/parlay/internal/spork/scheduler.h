@@ -6,6 +6,7 @@
 //   fiber.h               context switching, stacks, which fiber each thread runs
 //   tokens.h              tokens, credit clocks and settle; disabling beats
 //   timing.h              what heartbeats cost (-DSPORK_HEARTBEAT_TIMING)
+//   sigsafe_ptr.h         async-signal-safe pointer class
 //   prom_handler_deque.h  promotable forks, and promoting them
 //   job.h                 the job a promotion spawns; exceptions across joins
 //   handoff.h             running jobs on fibers, and the joins
@@ -16,6 +17,7 @@
 #include "fiber.h"
 #include "tokens.h"
 #include "timing.h"
+#include "sigsafe_ptr.h"
 #include "prom_handler_deque.h"
 #include "job.h"
 #include "handoff.h"
